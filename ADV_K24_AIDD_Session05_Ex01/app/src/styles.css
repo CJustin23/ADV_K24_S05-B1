@@ -260,22 +260,3 @@ select {
 .room-book-btn {
   width: 100%;
 }
-
-.booking-table {
-  width: 100%;
-  border-collapse: collapse;
-  background: #ffffff;
-}
-
-.booking-table th,
-.booking-table td {
-  border: 1px solid var(--border);
-  padding: 8px;
-  text-align: left;
-}
-
-.btn-cancel {
-  background: #1d4ed8;
-  color: #ffffff;
-  border-radius: 2px;
-}
